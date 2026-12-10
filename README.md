@@ -1,6 +1,6 @@
-# Workspaces for Neovim
+# vimwok-workspaces
 
-Named workspaces and sessions saved with native `:mksession`. The package requires `nvim-editor-core`. Call `require("nvim_workspaces").setup()` to register session and workspace commands. The package uses the profile's existing `sessions-v2` state directory.
+Named workspaces and sessions saved with native `:mksession`. The package requires `vimwok-editor-core`. Call `require("nvim_workspaces").setup()` to register session and workspace commands. The package uses the profile's existing `sessions-v2` state directory.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
